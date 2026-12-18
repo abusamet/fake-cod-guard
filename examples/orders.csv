@@ -1,0 +1,5 @@
+order_id,phone,customer_name,address,district,zone,product,quantity,total_bdt,delivery_charge_bdt,return_charge_bdt,packing_cost_bdt,confirmation,advance_paid_bdt,chat_before_order
+ORD-1001,01700000001,Fictional Buyer A,"House 12, Road 5, Dhanmondi",Dhaka,inside_dhaka,Cotton Panjabi,1,1450,60,60,30,confirmed,0,yes
+ORD-1002,01800000002,Fictional Buyer B,Chattogram,Chattogram,outside_dhaka,Wireless Earbuds,2,3980,130,130,40,unconfirmed,0,no
+ORD-1003,+8801900000003,Fictional Buyer C,"Village Charpara, Bazar Road",Barishal,outside_dhaka,Leather Wallet,1,890,130,130,25,unreachable,0,yes
+ORD-1004,12345,Fictional Buyer D,, ,outside_dhaka,Smart Watch,6,17940,150,150,60,unconfirmed,0,no
