@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#123a6d"/></linearGradient></defs>
+<rect width="1280" height="360" fill="url(#g)"/>
+<circle cx="1120" cy="70" r="150" fill="#c9a227" opacity="0.14"/>
+<circle cx="90" cy="320" r="110" fill="#c9a227" opacity="0.10"/>
+<path d="M120 92 l34 -14 l34 14 v34 c0 34 -16 52 -34 62 c-18 -10 -34 -28 -34 -62 z" fill="none" stroke="#c9a227" stroke-width="6"/>
+<path d="M138 132 l14 14 l26 -30" fill="none" stroke="#c9a227" stroke-width="7" stroke-linecap="round"/>
+<text x="230" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">fake-cod-guard</text>
+<text x="234" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#d8e4f5">Screen COD orders before you ship — ship, confirm, advance, or hold.</text>
+<text x="234" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#c9a227">Explainable risk scoring for Bangladesh F-commerce · zero dependencies</text>
+</svg>

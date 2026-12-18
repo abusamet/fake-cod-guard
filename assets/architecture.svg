@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<rect width="1280" height="300" fill="#0b1f3a"/>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#ffffff" text-anchor="middle">
+<rect x="40" y="105" width="230" height="90" rx="14" fill="#123a6d" stroke="#c9a227"/>
+<text x="155" y="143">Orders CSV</text><text x="155" y="175" font-size="19" fill="#d8e4f5">+ your phone history</text>
+<rect x="360" y="105" width="250" height="90" rx="14" fill="#123a6d" stroke="#c9a227"/>
+<text x="485" y="143">Signal scoring</text><text x="485" y="175" font-size="19" fill="#d8e4f5">every point explained</text>
+<rect x="700" y="105" width="250" height="90" rx="14" fill="#123a6d" stroke="#c9a227"/>
+<text x="825" y="143">Decision</text><text x="825" y="175" font-size="19" fill="#d8e4f5">ship / confirm / advance / hold</text>
+<rect x="1010" y="105" width="230" height="90" rx="14" fill="#123a6d" stroke="#c9a227"/>
+<text x="1125" y="143">Report + message</text><text x="1125" y="175" font-size="19" fill="#d8e4f5">CSV · JSON · Markdown · BN/EN</text>
+<g stroke="#c9a227" stroke-width="4"><path d="M272 150 H356"/><path d="M612 150 H696"/><path d="M952 150 H1006"/></g>
+<text x="640" y="60" font-size="28" font-weight="700">How fake-cod-guard works</text>
+<text x="640" y="255" font-size="20" fill="#d8e4f5">Your data only — no courier scraping, no network calls, phones masked in reports.</text>
+</g></svg>
